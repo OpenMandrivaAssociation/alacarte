@@ -1,10 +1,10 @@
 Summary:	Simple menu editor for Gnome
 Name:		alacarte
 Version:  3.58.0
-Release:  5
+Release:  6
 Group:		System/Configuration/Other
 License:	LGPLv2+
-URL:		https://www.realistanew.com/projects/alacarte/
+URL:		https://gitlab.gnome.org/GNOME/alacarte
 Source0:	https://ftp.gnome.org/pub/GNOME/sources/%{name}/%{name}-%{version}.tar.xz
 
 BuildRequires:	autoconf
